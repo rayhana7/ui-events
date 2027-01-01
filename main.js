@@ -108,10 +108,17 @@ function resetFlipHandler(){
   flowLink.classList.remove('flip')
 }
 
-
-
-
-
+//USER LINK
+//stap 1: selcteer de user link en sla deze op in een varibele
+let userLink = document.querySelector('a[href="#user"]')
+//stap 2: voeg een keyup event toe aan de user link
+document.addEventListener('keyup', userHandler)
+//stap 3: maak een functie die de kleur verandert op basis van de ingedrukte toets
+function userHandler (event){
+  if (event.key === 'r'){
+    userLink.style.color = 'red'
+  }
+}
 
 
 
