@@ -120,7 +120,19 @@ function userHandler (event){
   }
 }
 
-
+//INTERFACE LINK
+//stap 1: selecteer de interface link en sla deze op in een variabele
+let interfaceLink = document.querySelector('a[href="#interface"]')
+//stap 2: voeg een keydown event listener toe aan de interface link
+interfaceLink.addEventListener ('keydown', interfaceHandler)
+interfaceLink.addEventListener ('keyup', resetInterfaceHandler)
+//stap 3: maak een functie aan voor de keydown
+function interfaceHandler (event){
+  interfaceLink.classList.add('inflate')
+}
+function resetInterfaceHandler(){
+  interfaceLink.classList.remove('inflate')
+}
 
 
 

@@ -175,4 +175,6 @@ CSS kan overschrijven zonder important te hoeven gebruiken.
 /*draait de Flow-link om*/
 }
 
-
+.inflate {
+  transform: scale(2);
+}
