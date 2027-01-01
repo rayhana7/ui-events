@@ -15,6 +15,7 @@ function scaleHandler() {
 }
 
 
+//DESIGN LINK
 //stap 1: selecteer het Design linkje, en sla deze op in een variabele
 let designLink = document.querySelector('a[href="#design"]')
 
@@ -23,28 +24,37 @@ let designLink = document.querySelector('a[href="#design"]')
 designLink.addEventListener('click', jumpHandler)
 
 //Deze jumpHandler functie staat klaar voor als we 'm aanroepen; deze wordt dus
-//_niet_ meteen bij jhet laden van de pagina aangeroepen
-
-function jumpHandler(){
-
+//_niet_ meteen bij het laden van de pagina aangeroepen
+function jumpHandler() {
 
 // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
 designLink.classList.toggle('jump')
 }
 
-//extraatje, waardoor de lass weer weggehaald wordt zodra de animatie afgelopen is
-//Dit is trouwen geen UIEevent, maar een AnimatieEvent
-designLink.addEventListener('animationend',jumpHandler)
-// Deze jumpHandler functie staat klaar voor als we 'm aanroepen; deze wordt dus
-// _niet_ meteen bij het laden van de pagina aangeroepen
-function jumpHandler() {
-  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
-  designLink.classList.toggle('jump')
-}
-
-// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
-// Dit is trouwens geen UIEvent, maar een AnimationEvent
+//extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+//Dit is trouwen geen UIEvent, maar een AnimationEvent
 designLink.addEventListener('animationend', jumpHandler)
+
+
+
+//stap 1: 
+let designLink = document.querySelector('[href="#and"]')
+
+//stap 2: 
+andLink.addEventListener('click', jumpHandler)
+//stap 3:
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
