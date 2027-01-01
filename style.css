@@ -146,14 +146,23 @@ a[href="#design"] {
   background-color: #9d7beb;
   color: #050840 !important;
 /*verandert de achtergrondkleur en tekstkleur*/
+/* !important overschrijft de bestaande witte tekstkleur bij focus */
 }
 
-
-[href="#fix"] {
-
+/*Alternatief zonder !important:
+[href="#sprint-5"].color {
+  background-color: #9d7beb;
+  color: #050840;
 }
+dit is een specifieker selector waardoor de witte tekstkleur uit de bestaande
+CSS kan overschrijven zonder important te hoeven gebruiken.
+*/
+
 
 [href="#the"] {
-
+  transition: transform 0.6s ease;
+}
+.rotate{ 
+  transform: rotate(360deg);
 }
 

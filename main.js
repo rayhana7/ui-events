@@ -83,6 +83,17 @@ function textHandler(){
   fixLink.textContent = 'Gefixt!'
 }
 
+//THE LINK
+//stap 1: selcteer de the link en sla deze op in een variabele
+let theLink = document.querySelector('a[href="#the"]')
+//stap 2: voeg een mouseout event toe aan de the link
+theLink.addEventListener('mouseout', rotateHandler)
+//stap 3: maak een functie die de the tekst laat draaien wanneer je de muis ervan afhaalt
+function rotateHandler () {
+//voegt de rotate-class toe aan de the-link
+  theLink.classList.add('rotate')
+}
+
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
