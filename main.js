@@ -36,13 +36,17 @@ designLink.classList.toggle('jump')
 designLink.addEventListener('animationend', jumpHandler)
 
 
+//& LINK
 
-//stap 1: 
-let designLink = document.querySelector('[href="#and"]')
+//stap 1: selecteer het &-linkje en sla deze op in een variabele
+let andLink = document.querySelector('a[href="#and"]')
 
-//stap 2: 
-andLink.addEventListener('click', jumpHandler)
-//stap 3:
+//stap 2: voeg een click even listener toe aan het &-linkje
+andLink.addEventListener('click', translateHandler)
+//stap 3: maak een functie die de CSS-class aan- en uitzet
+function translateHandler(){
+  andLink.classList.toggle('translate')
+}
 
 
 

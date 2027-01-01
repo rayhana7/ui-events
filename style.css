@@ -94,7 +94,13 @@ a[href="#design"] {
 }
 
 [href="#and"] {
+  transition: transform 0.3s ease;
+/*zorgt voor een soepele verplaatsing van het & linkje*/
+}
 
+.translate{ 
+  transform: translate(20px,0);
+/*verplaatst het & linkje 20 pixels naar rechts*/
 }
 
 [href="#development"]{
