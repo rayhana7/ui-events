@@ -86,11 +86,11 @@ a[href="#design"] {
 /* Hieronder komen jouw animaties en stijlen */
 
 [href="#frontend"] {
-  transition: ;
-  color: #7ce7c9;
-  transform: scale();
+  transition: transform 0.3s ease;
+}
 
-
+.scale{ 
+  transform: scale(1.5);
 }
 
 [href="#and"] {

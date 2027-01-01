@@ -1,7 +1,20 @@
 /* De eerste interactie is al voor jullie uitgewerkt
    Als je op het 2e linkje klikt (Design), springt deze omhoog */
 
-// Stap 1: selecteer het Design linkje, en sla deze op in een variabele
+
+//FRONTEND LINK
+   //stap 1: selecteer de Frontend Link en sla deze op in een variabele
+let frontendLink = document.querySelector('[href="#frontend"]')
+
+//stap 2: voeg een click event listener toe aan de Frontend Link
+frontendLink.addEventListener('click', scaleHandler)
+
+//stap 3: toggle een CSS class op het element om de scale animatie te tonen 
+function scaleHandler() {
+  frontendLink.classList.toggle('scale')
+}
+
+
 //stap 1: selecteer het Design linkje, en sla deze op in een variabele
 let designLink = document.querySelector('a[href="#design"]')
 
