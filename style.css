@@ -87,10 +87,12 @@ a[href="#design"] {
 
 [href="#frontend"] {
   transition: transform 0.3s ease;
+/*zorgt voro een soepele vergroting van de Frontend-link*/
 }
 
 .scale{ 
   transform: scale(1.5);
+/*vergroot de Frontend-link 1,5 keer*/
 }
 
 [href="#and"] {
