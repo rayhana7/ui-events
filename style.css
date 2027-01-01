@@ -175,7 +175,7 @@ CSS kan overschrijven zonder important te hoeven gebruiken.
 /*draait de Flow-link om*/
 }
 
-.inflate {
+[href="#interface"].inflate {
   transform: scale(2);
 }
 
