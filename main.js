@@ -150,6 +150,23 @@ function eventsHandler(event) {
 }
 
 
+//INTERACTION LINK
+//stap 1: selcteer de onteraction-link en sla deze op in een variabele
+let interactionLink = document.querySelector('a[href="#interaction"]')
+//stap 2: voeg een mousemove event listener toe aan de interaction link
+interactionLink.addEventListener('mousemove', interactionHandler)
+//stap 3: maak een functie aan voor het mousemove-event
+function interactionHandler(event){
+  let x = event.offsetX
+//geeft de horizontale positie van je muis binnen de link 
+  let y = event.offsetY
+//geeft de verticale positie van je muis binnen de link
+interactionLink.style.setProperty('--x', `${x}px`)
+interactionLink.style.setProperty('--y', `${y}px`)
+}
+
+
+
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 

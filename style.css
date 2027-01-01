@@ -182,3 +182,7 @@ CSS kan overschrijven zonder important te hoeven gebruiken.
 [href="#events"].bigger{ 
   transform: scale(2);
 }
+
+[href="#interaction"] {
+  background: radial-gradient(circle at var(--x) var(--y), yellow, transparent);
+}
