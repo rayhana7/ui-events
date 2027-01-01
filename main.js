@@ -134,8 +134,20 @@ function resetInterfaceHandler(){
   interfaceLink.classList.remove('inflate')
 }
 
-
-
+//EVENTS LINK
+//stap 1: selecteer de events link en sla deze op in een variabele
+let eventsLink = document.querySelector('a[href="#events"]')
+//stap 2: voeg een wheel event listener toe aan de events link
+eventsLink.addEventListener('wheel', eventsHandler)
+//stap 3: maak een functie aan voor het wheel-event
+function eventsHandler(event) {
+  if (event.deltaY <0) {
+    eventsLink.classList.add('bigger')
+  } else{
+    eventsLink.classList.remove('bigger')
+  }
+//controleert of je omhoog of omlaag scrolt
+}
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies

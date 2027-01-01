@@ -178,3 +178,7 @@ CSS kan overschrijven zonder important te hoeven gebruiken.
 .inflate {
   transform: scale(2);
 }
+
+[href="#events"].bigger{ 
+  transform: scale(2);
+}
