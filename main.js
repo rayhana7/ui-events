@@ -94,6 +94,29 @@ function rotateHandler () {
   theLink.classList.add('rotate')
 }
 
+//FLOW LINK
+//stap 1: selcteer de flow link en sla deze op in een variabele
+let flowLink = document.querySelector('a[href="#flow"]')
+//stap 2: voeg een mousedown en mouseup event toe aan de flow link
+flowLink.addEventListener('mousedown', flipHandler)
+flowLink.addEventListener('mouseup', resetFlipHandler)
+//stap 3: maak een functie die de flip-class toevoegt
+function flipHandler(){
+  flowLink.classList.add('flip')
+}
+function resetFlipHandler(){
+  flowLink.classList.remove('flip')
+}
+
+
+
+
+
+
+
+
+
+
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies

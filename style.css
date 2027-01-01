@@ -166,3 +166,13 @@ CSS kan overschrijven zonder important te hoeven gebruiken.
   transform: rotate(360deg);
 }
 
+[href="#flow"] {
+  transition: transform 0.6s ease;
+}
+
+.flip {
+  transform: rotateY(180deg);
+/*draait de Flow-link om*/
+}
+
+
