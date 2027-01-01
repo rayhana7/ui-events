@@ -138,12 +138,16 @@ a[href="#design"] {
 }
 
 
-
-
-[href="#sprint"] {
-
-
+[href="#sprint-5"] {
+  transition: background-color 0.5s ease, color 0.5s ease;
 }
+
+.color{
+  background-color: #9d7beb;
+  color: #050840 !important;
+/*verandert de achtergrondkleur en tekstkleur*/
+}
+
 
 [href="#fix"] {
 

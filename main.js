@@ -37,7 +37,6 @@ designLink.addEventListener('animationend', jumpHandler)
 
 
 //& LINK
-
 //stap 1: selecteer het &-linkje en sla deze op in een variabele
 let andLink = document.querySelector('a[href="#and"]')
 
@@ -61,12 +60,17 @@ function shakeHandler() {
 }
 
 
+//SPRINT-5 LINK
+//stap 1: selecteer de sprint 5 Link en sla deze op in een variabele
+let sprint5Link = document.querySelector('a[href="#sprint-5"]')
 
+//stap 2: voeg een focus event listener toe aan de sprint- 5 link
+sprint5Link.addEventListener('focus', colorHandler)
 
-
-
-
-
+//stap 3: maak een functie die de color-class toevoegt
+function colorHandler(){
+  sprint5Link.classList.add('color')
+}
 
 
 
