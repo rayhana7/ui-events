@@ -48,8 +48,17 @@ function translateHandler(){
   andLink.classList.toggle('translate')
 }
 
+//Development LINK
+//stap 1: selecteer het development-linkje en sla deze op in een variabele
+let developmentLink = document.querySelector('a[href="#development"]')
 
+//stap 2: voeg een double click event listener toe aan de Development-link
+developmentLink.addEventListener('dblclick', shakeHandler)
 
+//stap 3: maak een functie die de shake-class aan-en uitzet
+function shakeHandler() {
+  developmentLink.classList.toggle('shake')
+}
 
 
 
