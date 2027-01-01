@@ -72,7 +72,16 @@ function colorHandler(){
   sprint5Link.classList.add('color')
 }
 
-
+//FIX LINK
+//stap 1: selecteer de fix link en sla deze op in een variabele
+let fixLink = document.querySelector('a[href="#fix"]')
+//stap 2: voeg een mouseover event toe aan de Fix-link
+fixLink.addEventListener('mouseover', textHandler)
+//stap 3: maak een functie die de tekst van de Fix-link verandert
+function textHandler(){
+//verandert de tekst van de Fix-link
+  fixLink.textContent = 'Gefixt!'
+}
 
 
 
